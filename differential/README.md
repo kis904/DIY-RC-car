@@ -7,7 +7,7 @@
 
 ## Assemble guide
 
- ### Disclaimer: always use oil or machine grease
+ ### Disclaimer: always use oil or machine grease to decrease friction
  
   1. Watch images in order from diff1 to diff8
   2. Open the step file in Fusion or appropriate software
