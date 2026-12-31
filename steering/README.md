@@ -7,7 +7,7 @@
 
 ## Assemble guide
 
- ### Disclaimer: always use oil or machine grease, use right size wheel to proper function
+ ### Disclaimer: always use oil or machine grease to decrease friction, use right size wheel to proper function (12mm hex, around 65mm diameter, 25mm width)
 
    1. Insert the hexagon to the wheel
    2. Screw the screw looking shaft to the hexagon through the pipe that has threads on its outer face
