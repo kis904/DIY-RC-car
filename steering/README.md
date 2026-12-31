@@ -11,5 +11,6 @@
 
    1. Insert the hexagon to the wheel
    2. Screw the screw looking shaft to the hexagon through the pipe that has threads on its outer face
-   3. Now lock that complex thing to the vertical steering shaft
-   4. You're ready to insert that to the main frame
+   3. Now lock that complex thing to the vertical steering shaft, but after inserted to main frame adjust it to make the wheel be in the same face as the main frame's outermost paralel face
+   4. If you didn't understand the previous step don't worry watch the images, .step files
+   5. You're ready to insert that to the main frame
