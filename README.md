@@ -1,7 +1,10 @@
 # DIY RC car
 -------------
 
-A 1/10 DIY RC car designed for on-road and a bit worse mud roads, not off-road. Planned for 80-100km/h max speed, although I'm not sure what is going to be it's max speed when built.
+A **1/10 scale DIY RC car** designed for on-road and a bit worse mud roads, not off-road. Planned for 80-100km/h max speed, although I'm not sure what is going to be it's max speed when built.
+
+I made this as I'm a car enthusiast and wanted to make my own RC car and see how it'll look like and work.
+
 For that I made plenty of things, but first see the BOM to understand the explanation of the project easier later:
 
 ## FULL BOM:
